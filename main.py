@@ -9,3 +9,8 @@ def greetWhite():
 
 def greetBlack():
     print("hello black")
+
+if __name__ == "__main__":
+    print("hello everyone")
+    greetWhite()
+    greetBlack()
